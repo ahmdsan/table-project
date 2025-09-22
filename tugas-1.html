@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-pembelian</title>
+    <link rel="stylesheet" href="./css/form2.css">
+</head>
+
+<body>
+    <form action="#">
+        <h1>Form pembelian</h1>
+        <div class="nama">
+            <div class="nama-depan">
+                <label for="nama-depan">Nama depan</label>
+                <input type="text" id="nama-depan" placeholder="Masukkan nama depan">
+            </div>
+
+            <div class="nama-belakang">
+                <label for="nama-belakang">Nama belakang</label>
+                <input type="text" id="nama-belakang" placeholder="Masukkan nama belakang">
+            </div>
+        </div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Masukkan email">
+        <div class="nomor">
+            <label for="telpon">Nomor telepon</label>
+            <input type="number" id="telpon" placeholder="Nomer telepon">
+            <button class="verifikasi">Verifikasi</button>
+        </div>
+        <label for="jenis">Jenis pembelian</label>
+        <select name="jenis pembelian" id="jenis">
+            <option value="Sepatu">Sepatu</option>
+            <option value="Baju">Baju</option>
+            <option value="Celana">Celana</option>
+            <option value="Jaket">Jaket</option>
+        </select>
+
+        <label for="tanggal">Tanggal pembelian</label>
+        <input type="date" id="tanggal" placeholder="Pilih tanggal">
+
+        <label for="harga">Harga</label>
+        <input type="text" id="harga" placeholder="Masukkan harga">
+
+        <button type="submit" class="submit">Submit</button>
+    </form>
+</body>
+
+</html>
